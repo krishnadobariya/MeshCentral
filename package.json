@@ -14,8 +14,8 @@
     "Intel AMT"
   ],
   "scripts": {
-    "start":"nodemon meshcentral.js",
-    "build":"npm install"
+    "start": "node init && nodemon meshcentral.js",
+    "build": "node init && npm install"
   },
   "homepage": "https://meshcentral.com",
   "description": "Web based remote computer management server",
@@ -60,10 +60,6 @@
   },
   "engines": {
     "node": ">=10.0.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/Ylianst/MeshCentral.git"
   },
   "readme": "readme.md"
 }
